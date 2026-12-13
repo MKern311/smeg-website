@@ -76,8 +76,8 @@
     if (today < start || today > end) {
       marker.hidden = true;
     } else {
-      /* Position auf der Achse entlang der Spalten (3 : 1 : 3 : 4 Monate), damit
-         der Marker über der richtigen Phase steht */
+      /* Position entlang der Spaltenbreiten (3 : 2 : 3 : 4), damit der Marker
+         über der richtigen Phase steht */
       const cols = getComputedStyle(timeline.querySelector('.tl-phases')).gridTemplateColumns.split(' ').length;
       let pos;
       if (cols === 4) {
@@ -97,17 +97,6 @@
       if (pos === undefined) pos = ((today - start) / (end - start)) * 100;
       timeline.style.setProperty('--today', pos.toFixed(2) + '%');
     }
-  }
-
-  /* ---------- Spiegelung auf den Glaskacheln ---------- */
-  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.tile').forEach((tile) => {
-      tile.addEventListener('pointermove', (e) => {
-        const r = tile.getBoundingClientRect();
-        tile.style.setProperty('--mx', `${e.clientX - r.left}px`);
-        tile.style.setProperty('--my', `${e.clientY - r.top}px`);
-      });
-    });
   }
 
   /* ---------- Navigation: aktiver Abschnitt ---------- */

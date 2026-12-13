@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SMEG – Social Media for Eudaimonic Growth · Hochschule Heilbronn</title>
-<meta name="description" content="Das Forschungsprojekt SMEG der Hochschule Heilbronn untersucht, unter welchen Bedingungen die Nutzung sozialer Medien das persönliche Wachstum und das psychologische Wohlbefinden von Studierenden und Berufseinsteigenden fördert.">
+<meta name="description" content="SMEG ist ein Forschungsprojekt der Hochschule Heilbronn. Es untersucht, welche Formen der Social-Media-Nutzung persönliches Wachstum und psychologisches Wohlbefinden fördern.">
 <meta name="theme-color" content="#354E91">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
@@ -21,7 +21,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=6">
+<link rel="stylesheet" href="assets/css/style.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -29,7 +29,7 @@
   "@type": "ResearchProject",
   "name": "SMEG – Social Media for Eudaimonic Growth",
   "alternateName": "SMEG",
-  "description": "Forschungsprojekt zur Frage, unter welchen Bedingungen Social-Media-Nutzung persönliches Wachstum und psychologisches Wohlbefinden von Studierenden und Berufseinsteigenden fördert.",
+  "description": "Forschungsprojekt zur Frage, welche Formen der Social-Media-Nutzung persönliches Wachstum und psychologisches Wohlbefinden fördern.",
   "startDate": "2026-08-01",
   "endDate": "2027-06-30",
   "parentOrganization": {
@@ -50,240 +50,242 @@
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<!-- Farbfeld hinter dem Glas: ruht, bewegt sich nicht -->
-<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i><i class="a4"></i></div>
-
-<header class="nav-wrap">
-  <nav class="nav glass" aria-label="Seitennavigation">
+<header class="header">
+  <nav class="nav wrap" aria-label="Seitennavigation">
     <a class="nav-brand" href="#top" aria-label="SMEG, zum Seitenanfang">
-      <img src="assets/logo/smeg-zeichen.svg" alt="" width="22" height="36">
-      <span>SMEG</span>
+      <img src="assets/logo/smeg-logo-farbe.svg" alt="" width="141" height="50">
     </a>
     <ul class="nav-links">
-      <li><a href="#projekt">Projekt</a></li>
+      <li><a href="#frage">Forschungsfrage</a></li>
       <li><a href="#modell">Modell</a></li>
       <li><a href="#studien">Studien</a></li>
       <li><a href="#zeitplan">Zeitplan</a></li>
       <li><a href="#ergebnisse">Ergebnisse</a></li>
       <li><a href="#team">Team</a></li>
     </ul>
-    <a class="nav-cta" href="#mitmachen">Mitmachen</a>
+    <a class="btn btn-yellow nav-cta" href="#mitmachen">Mitmachen</a>
   </nav>
 </header>
 
+<aside class="notice" aria-label="Hinweis zur Befragung">
+  <p class="wrap">Die SMEG-Befragung läuft bis Ende Februar 2027. Sie ist anonym und dauert rund 15 Minuten. <a href="#mitmachen">Zur Teilnahme</a></p>
+</aside>
+
 <main id="inhalt">
 
-  <!-- ============ HERO ============ -->
+  <!-- ============ HERO (Titelfolie) ============ -->
   <section class="hero wrap" id="top" aria-labelledby="hero-title">
-    <div class="hero-panel">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="hero-copy">
-        <img class="hero-logo" src="assets/logo/smeg-logo-weiss.svg" alt="SMEG – Social Media for Eudaimonic Growth" width="338" height="120">
-        <p class="eyebrow eyebrow--dark reveal" style="--d:60ms">Forschungsprojekt der Hochschule Heilbronn</p>
-        <h1 id="hero-title" class="display">
-          <span class="mask-line"><span style="--d:120ms">Kann Social Media</span></span>
-          <span class="mask-line"><span style="--d:200ms">zu eudaimonischem</span></span>
-          <span class="mask-line"><span style="--d:280ms">Wachstum führen?</span></span>
-        </h1>
-        <p class="hero-lead reveal" style="--d:380ms">SMEG untersucht, unter welchen Bedingungen die Nutzung sozialer Medien das persönliche Wachstum und das psychologische Wohlbefinden von Studierenden und Berufseinsteigenden fördert.</p>
-        <div class="hero-actions reveal" style="--d:460ms">
-          <a class="btn btn-yellow" href="#mitmachen">An der Studie teilnehmen</a>
-          <a class="btn btn-ghost" href="#modell">Zum Forschungsmodell</a>
-        </div>
+    <figure class="hero-photo">
+      <picture>
+        <source srcset="assets/img/smeg-team-hero.webp" type="image/webp">
+        <img src="assets/img/smeg-team-hero.jpg" alt="Das vierköpfige SMEG-Projektteam steht im Freien vor einer Grünfläche." width="1280" height="720" fetchpriority="high">
+      </picture>
+      <figcaption class="glass-chip">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-status>Laufzeit August 2026 bis Juni 2027</span>
+      </figcaption>
+    </figure>
+    <div class="hero-band">
+      <p class="hero-kicker reveal" style="--d:60ms">Forschungsprojekt der Hochschule Heilbronn</p>
+      <h1 id="hero-title" class="display">
+        <span class="mask-line"><span style="--d:120ms">Kann Social Media zu</span></span>
+        <span class="mask-line"><span style="--d:200ms">eudaimonischem Wachstum führen?</span></span>
+      </h1>
+      <p class="hero-lead reveal" style="--d:320ms">SMEG untersucht, welche Formen der Social-Media-Nutzung das persönliche Wachstum und das psychologische Wohlbefinden fördern.</p>
+      <div class="hero-actions reveal" style="--d:400ms">
+        <a class="btn btn-yellow" href="#frage">Zur Forschungsfrage</a>
+        <a class="btn btn-white" href="#studien">Zu den Studien</a>
       </div>
-      <figure class="hero-photo reveal" style="--d:220ms">
-        <picture>
-          <source srcset="assets/img/smeg-team.webp" type="image/webp">
-          <img src="assets/img/smeg-team.jpg" alt="Das vierköpfige SMEG-Projektteam steht im Freien vor einer Grünfläche." width="930" height="720" fetchpriority="high">
-        </picture>
-        <figcaption class="glass-chip">
-          <span class="dot" aria-hidden="true"></span>
-          <span data-status>Laufzeit 08/2026 bis 06/2027</span>
-        </figcaption>
-      </figure>
     </div>
   </section>
 
-  <!-- ============ STECKBRIEF ============ -->
+  <!-- ============ PROJEKT IN ZAHLEN ============ -->
   <section class="section wrap" id="projekt" aria-labelledby="projekt-title">
-    <div class="section-head reveal">
-      <p class="eyebrow">Projektsteckbrief</p>
-      <h2 id="projekt-title" class="h2">Worum es geht</h2>
-    </div>
+    <p class="label reveal">Projekt auf einen Blick</p>
+    <h2 id="projekt-title" class="h2 reveal">SMEG läuft elf Monate und umfasst drei Studien.</h2>
 
-    <div class="bento">
-      <article class="tile glass tile--goal reveal" style="--d:0ms">
-        <h3 class="tile-label">Projektziel</h3>
-        <p class="tile-statement">Verstehen, welche Social-Media-Nutzung Menschen wachsen lässt.</p>
-        <p>Das Projekt betrachtet die Wirkung der Social-Media-Nutzung auf zwei Zeitebenen: langfristig auf persönliches Wachstum und psychologisches Wohlbefinden, kurzfristig auf Wohlbefinden und Aufmerksamkeit. Es verbindet dazu Social-Media-Forschung, Psychologie und Wohlbefindensforschung.</p>
-      </article>
-
-      <article class="tile glass tile--time reveal" style="--d:60ms">
-        <h3 class="tile-label">Projektzeitraum</h3>
-        <p class="tile-value">01.08.2026 <span aria-hidden="true">–</span><span class="sr-only">bis</span> 30.06.2027</p>
+    <ul class="stats">
+      <li class="stat stat--blue reveal" style="--d:0ms">
+        <p class="stat-num">11</p>
+        <p class="stat-label">Monate Laufzeit</p>
+        <p class="stat-meta">01.08.2026 bis 30.06.2027</p>
         <div class="progress" data-progress data-start="2026-08-01" data-end="2027-06-30">
           <div class="progress-track"><div class="progress-bar"></div></div>
           <p class="progress-text" aria-live="polite">11 Monate Laufzeit</p>
         </div>
-      </article>
+      </li>
+      <li class="stat stat--sky reveal" style="--d:60ms">
+        <p class="stat-num">3</p>
+        <p class="stat-label">Studien</p>
+        <p class="stat-meta">Befragung, Intervention, Labor</p>
+        <a class="btn btn-white btn-sm" href="#studien">Zu den Studien</a>
+      </li>
+      <li class="stat stat--teal reveal" style="--d:120ms">
+        <p class="stat-num">1.000</p>
+        <p class="stat-label">Teilnehmende</p>
+        <p class="stat-meta">Ziel der Online-Befragung</p>
+        <a class="btn btn-white btn-sm" href="#mitmachen">Mitmachen</a>
+      </li>
+      <li class="stat stat--navy reveal" style="--d:180ms">
+        <p class="stat-num">7</p>
+        <p class="stat-label">Nutzungsmuster</p>
+        <p class="stat-meta">im Forschungsmodell</p>
+        <a class="btn btn-white btn-sm" href="#modell">Zum Modell</a>
+      </li>
+    </ul>
 
-      <article class="tile glass tile--fund reveal" style="--d:120ms">
-        <h3 class="tile-label">Zuwendungsgeber</h3>
-        <p class="tile-value">Dieter Schwarz Stiftung</p>
-        <p class="tile-meta">Programm „Innovative Sonderprojekte“ der Hochschule Heilbronn</p>
-      </article>
-
-      <article class="tile glass tile--focus reveal" style="--d:60ms">
-        <h3 class="tile-label">Forschungsschwerpunkt</h3>
-        <p class="tile-value">Digital Living Environments &amp; Health</p>
-      </article>
-
-      <article class="tile glass tile--lead reveal" style="--d:120ms">
-        <h3 class="tile-label">Projektleitung</h3>
-        <p class="tile-value">Prof. Dr. Manuel Kern</p>
-        <p class="tile-meta">Fakultät Wirtschaft / Wirtschaftsinformatik · <a href="https://www.hs-heilbronn.de/de/iwi" rel="noopener">Forschungsinstitut für Wirtschaftsinformatik</a></p>
-      </article>
-
-      <article class="tile glass tile--out reveal" style="--d:180ms">
-        <h3 class="tile-label">Ergebnis</h3>
-        <p class="tile-value">Messmodelle, Interventionskatalog, GUIndex und ein Social-Media-Buddy</p>
-        <a class="tile-link" href="#ergebnisse">Alle Ergebnisse <span aria-hidden="true">→</span></a>
-      </article>
-    </div>
+    <dl class="facts reveal">
+      <div><dt>Projektleitung</dt><dd>Prof. Dr. Manuel Kern</dd></div>
+      <div><dt>Einrichtung</dt><dd>Fakultät Wirtschaft / Wirtschaftsinformatik, <a href="https://www.hs-heilbronn.de/de/iwi" rel="noopener">Forschungsinstitut für Wirtschaftsinformatik</a></dd></div>
+      <div><dt>Förderung</dt><dd>Dieter Schwarz Stiftung, Programm „Innovative Sonderprojekte“ der Hochschule Heilbronn</dd></div>
+      <div><dt>Forschungsschwerpunkt</dt><dd>Digital Living Environments &amp; Health</dd></div>
+    </dl>
   </section>
 
   <!-- ============ AUSGANGSLAGE ============ -->
   <section class="section wrap split" id="ausgangslage" aria-labelledby="lage-title">
     <div class="split-lead reveal">
-      <p class="eyebrow">Ausgangslage</p>
-      <h2 id="lage-title" class="h2 h2--xl">Die Forschung fragt meist, was Social Media schadet.</h2>
+      <p class="label">Ausgangslage</p>
+      <h2 id="lage-title" class="h2">Die Forschung fragt bisher vor allem, ob soziale Medien schaden.</h2>
     </div>
-    <ol class="points">
-      <li class="reveal" style="--d:0ms">
-        <span class="num" aria-hidden="true">01</span>
-        <div>
-          <h3>Dauer erklärt wenig</h3>
-          <p>Meta-Analysen zeigen: Die Nutzungsdauer hängt nur schwach mit dem Wohlbefinden zusammen <cite>(Hancock et al., 2022; Marciano et al., 2024)</cite>.</p>
-        </div>
-      </li>
-      <li class="reveal" style="--d:80ms">
-        <span class="num" aria-hidden="true">02</span>
-        <div>
-          <h3>Das Wie zählt</h3>
-          <p>Neuere Arbeiten fragen daher stärker, wie und warum Menschen soziale Medien nutzen <cite>(Valkenburg et al., 2022)</cite>.</p>
-        </div>
-      </li>
-      <li class="reveal" style="--d:160ms">
-        <span class="num" aria-hidden="true">03</span>
-        <div>
-          <h3>Wachstum ist kaum erforscht</h3>
-          <p>Welche Nutzungsformen eudaimonische Zielgrößen wie persönliches Wachstum fördern, ist bislang kaum untersucht. Interventionsstudien erfassen überwiegend hedonische Zielgrößen wie Stimmung und Zufriedenheit.</p>
-        </div>
-      </li>
-    </ol>
+    <div class="split-body">
+      <ol class="points">
+        <li class="reveal">
+          <span class="num" aria-hidden="true">01</span>
+          <div>
+            <h3>Die Nutzungsdauer erklärt wenig</h3>
+            <p>Wie lange jemand soziale Medien nutzt, hängt nur schwach mit dem Wohlbefinden zusammen <cite>(Hancock et al., 2022; Marciano et al., 2024)</cite>.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="num" aria-hidden="true">02</span>
+          <div>
+            <h3>Neuere Arbeiten untersuchen die Art der Nutzung</h3>
+            <p>Sie fragen deshalb, wie und warum Menschen soziale Medien nutzen <cite>(Valkenburg et al., 2022)</cite>.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="gap reveal">
+        <p class="gap-label">Forschungslücke</p>
+        <p>Welche Nutzung eudaimonische Zielgrößen wie persönliches Wachstum fördert, ist kaum untersucht. Interventionsstudien erfassen meist hedonische Zielgrößen wie Stimmung und Zufriedenheit.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORSCHUNGSFRAGE ============ -->
+  <section class="section wrap" id="frage" aria-labelledby="frage-title">
+    <div class="question reveal">
+      <p class="label label--light">Forschungsfrage</p>
+      <h2 id="frage-title" class="question-text">Welche Formen der Social-Media-Nutzung fördern persönliches Wachstum, eudaimonisches Erleben und psychologisches Wohlbefinden, und wirken sie über die Befriedigung von Kompetenz, Autonomie und Eingebundenheit?</h2>
+      <p class="question-note">Kompetenz, Autonomie und soziale Eingebundenheit sind die drei psychologischen Grundbedürfnisse der Selbstbestimmungstheorie <cite>(Ryan &amp; Deci, 2000)</cite>.</p>
+    </div>
   </section>
 
   <!-- ============ FORSCHUNGSMODELL ============ -->
-  <section class="section wrap" id="modell" aria-labelledby="modell-title">
-    <div class="section-head reveal">
-      <p class="eyebrow">Forschungsmodell</p>
-      <h2 id="modell-title" class="h2">Sieben Nutzungsmuster, drei Grundbedürfnisse, drei Zielgrößen</h2>
-      <p class="section-intro">Grundlage ist die Selbstbestimmungstheorie <cite>(Ryan &amp; Deci, 2000)</cite>. Das Modell nimmt an, dass positive Nutzungsmuster die psychologischen Grundbedürfnisse nach Kompetenz, Autonomie und sozialer Eingebundenheit befriedigen und über diese auf drei Zielgrößen wirken.</p>
-    </div>
+  <section class="section section--tint" id="modell" aria-labelledby="modell-title">
+    <div class="wrap">
+      <p class="label reveal">Forschungsmodell</p>
+      <h2 id="modell-title" class="h2 reveal">Sieben Nutzungsmuster wirken über drei Grundbedürfnisse auf drei Zielgrößen.</h2>
+      <p class="intro reveal">Das Modell beschreibt die langfristige Wirkung, die Studie 1 prüft. Wählen Sie ein Nutzungsmuster oder ein Grundbedürfnis, dann zeigt das Modell den angenommenen Wirkpfad.</p>
 
-    <div class="model glass reveal" data-model>
-      <svg class="model-lines" aria-hidden="true"></svg>
+      <div class="model reveal" data-model>
+        <svg class="model-lines" aria-hidden="true"></svg>
 
-      <div class="model-col-heads" aria-hidden="true">
-        <span>Nutzungsmuster</span><span>Grundbedürfnis</span><span>Zielgrößen</span>
+        <div class="model-col-heads" aria-hidden="true">
+          <span>Nutzungsmuster</span><span>Grundbedürfnis</span><span>Zielgrößen</span>
+        </div>
+
+        <div class="model-groups">
+          <div class="mgroup" data-need="kompetenz">
+            <ul class="patterns" aria-label="Nutzungsmuster mit Bezug zu Kompetenz">
+              <li><button type="button" class="pattern" data-need="kompetenz">Alltagsbewältigende Nutzung</button></li>
+              <li><button type="button" class="pattern" data-need="kompetenz">Lern- und entwicklungsorientierte Nutzung</button></li>
+            </ul>
+            <button type="button" class="need" data-need="kompetenz" data-node="kompetenz"><b>Kompetenz</b><span>Erleben eigener Wirksamkeit</span></button>
+          </div>
+          <div class="mgroup" data-need="autonomie">
+            <ul class="patterns" aria-label="Nutzungsmuster mit Bezug zu Autonomie">
+              <li><button type="button" class="pattern" data-need="autonomie">Explorationsorientierte Nutzung</button></li>
+              <li><button type="button" class="pattern" data-need="autonomie">Selbstreflexive Nutzung</button></li>
+              <li><button type="button" class="pattern" data-need="autonomie">Wertorientierte Nutzung</button></li>
+              <li><button type="button" class="pattern" data-need="autonomie">Intentionale Nutzung</button></li>
+            </ul>
+            <button type="button" class="need" data-need="autonomie" data-node="autonomie"><b>Autonomie</b><span>Erleben von Selbstbestimmung</span></button>
+          </div>
+          <div class="mgroup" data-need="eingebundenheit">
+            <ul class="patterns" aria-label="Nutzungsmuster mit Bezug zu Eingebundenheit">
+              <li><button type="button" class="pattern" data-need="eingebundenheit">Beziehungsorientierte Nutzung</button></li>
+            </ul>
+            <button type="button" class="need" data-need="eingebundenheit" data-node="eingebundenheit"><b>Eingebundenheit</b><span>Erleben sozialer Verbundenheit</span></button>
+          </div>
+        </div>
+
+        <ul class="outcomes" aria-label="Zielgrößen">
+          <li class="outcome outcome--peak" data-node="wachstum">
+            <span class="node" aria-hidden="true"></span>
+            <div>
+              <h3>Persönliches Wachstum</h3>
+              <p class="src">Ryff (1989)</p>
+              <ul class="facets"><li>Kontinuierliche Entwicklung</li><li>Offenheit für Neues</li><li>Selbstverbesserung über die Zeit</li></ul>
+            </div>
+          </li>
+          <li class="outcome" data-node="erleben">
+            <span class="node" aria-hidden="true"></span>
+            <div>
+              <h3>Eudaimonisches Erleben</h3>
+              <p class="src">Waterman et al. (2010)</p>
+              <ul class="facets"><li>Selbstentdeckung</li><li>Potenzialentfaltung</li><li>Sinn und Zweck</li><li>Anstrengungsbereitschaft</li><li>Intensives Engagement</li><li>Persönliche Expressivität</li></ul>
+            </div>
+          </li>
+          <li class="outcome" data-node="wohlbefinden">
+            <span class="node" aria-hidden="true"></span>
+            <div>
+              <h3>Psychologisches Wohlbefinden</h3>
+              <p class="src">Ryff (1989)</p>
+              <ul class="facets"><li>Lebenssinn</li><li>Selbstakzeptanz</li><li>Autonomie</li><li>Umweltbewältigung</li><li>Positive Beziehungen</li></ul>
+            </div>
+          </li>
+        </ul>
+
+        <p class="model-caption" aria-live="polite" data-caption>Annahme: Jedes Nutzungsmuster befriedigt ein Grundbedürfnis und wirkt über dieses auf alle drei Zielgrößen.</p>
       </div>
-
-      <div class="model-groups">
-        <div class="mgroup" data-need="kompetenz">
-          <ul class="patterns" aria-label="Nutzungsmuster mit Bezug zu Kompetenz">
-            <li><button type="button" class="pattern" data-need="kompetenz">Alltagsbewältigende Nutzung</button></li>
-            <li><button type="button" class="pattern" data-need="kompetenz">Lern- und entwicklungsorientierte Nutzung</button></li>
-          </ul>
-          <button type="button" class="need" data-need="kompetenz" data-node="kompetenz"><b>Kompetenz</b><span>Erleben eigener Wirksamkeit</span></button>
-        </div>
-        <div class="mgroup" data-need="autonomie">
-          <ul class="patterns" aria-label="Nutzungsmuster mit Bezug zu Autonomie">
-            <li><button type="button" class="pattern" data-need="autonomie">Explorationsorientierte Nutzung</button></li>
-            <li><button type="button" class="pattern" data-need="autonomie">Selbstreflexive Nutzung</button></li>
-            <li><button type="button" class="pattern" data-need="autonomie">Wertorientierte Nutzung</button></li>
-            <li><button type="button" class="pattern" data-need="autonomie">Intentionale Nutzung</button></li>
-          </ul>
-          <button type="button" class="need" data-need="autonomie" data-node="autonomie"><b>Autonomie</b><span>Erleben von Selbstbestimmung</span></button>
-        </div>
-        <div class="mgroup" data-need="eingebundenheit">
-          <ul class="patterns" aria-label="Nutzungsmuster mit Bezug zu Eingebundenheit">
-            <li><button type="button" class="pattern" data-need="eingebundenheit">Beziehungsorientierte Nutzung</button></li>
-          </ul>
-          <button type="button" class="need" data-need="eingebundenheit" data-node="eingebundenheit"><b>Eingebundenheit</b><span>Erleben sozialer Verbundenheit</span></button>
-        </div>
-      </div>
-
-      <ul class="outcomes" aria-label="Zielgrößen">
-        <li class="outcome outcome--peak" data-node="wachstum">
-          <span class="node" aria-hidden="true"></span>
-          <div>
-            <h3>Persönliches Wachstum</h3>
-            <p class="src">Ryff (1989)</p>
-            <ul class="facets"><li>Kontinuierliche Entwicklung</li><li>Offenheit für Neues</li><li>Selbstverbesserung über die Zeit</li></ul>
-          </div>
-        </li>
-        <li class="outcome" data-node="erleben">
-          <span class="node" aria-hidden="true"></span>
-          <div>
-            <h3>Eudaimonisches Erleben</h3>
-            <p class="src">Waterman et al. (2010)</p>
-            <ul class="facets"><li>Selbstentdeckung</li><li>Potenzialentfaltung</li><li>Sinn und Zweck</li><li>Anstrengungsbereitschaft</li><li>Intensives Engagement</li><li>Persönliche Expressivität</li></ul>
-          </div>
-        </li>
-        <li class="outcome" data-node="wohlbefinden">
-          <span class="node" aria-hidden="true"></span>
-          <div>
-            <h3>Psychologisches Wohlbefinden</h3>
-            <p class="src">Ryff (1989)</p>
-            <ul class="facets"><li>Lebenssinn</li><li>Selbstakzeptanz</li><li>Autonomie</li><li>Umweltbewältigung</li><li>Positive Beziehungen</li></ul>
-          </div>
-        </li>
-      </ul>
-
-      <p class="model-caption" aria-live="polite" data-caption>Wählen Sie ein Nutzungsmuster oder ein Grundbedürfnis, um seinen Wirkpfad zu sehen.</p>
     </div>
-    <p class="model-note reveal">Das Modell bildet die langfristige Wirkung ab und ist Grundlage von Studie 1.</p>
   </section>
 
   <!-- ============ STUDIEN ============ -->
   <section class="section wrap" id="studien" aria-labelledby="studien-title">
-    <div class="section-head reveal">
-      <p class="eyebrow">Untersuchungsdesign</p>
-      <h2 id="studien-title" class="h2">Zwei Studien, zwei Zeitebenen</h2>
-      <p class="section-intro">Die beiden Kernstudien unterscheiden sich in der betrachteten Zeitspanne und in der Methode.</p>
-    </div>
+    <p class="label reveal">Untersuchungsdesign</p>
+    <h2 id="studien-title" class="h2 reveal">Drei Studien betrachten Zusammenhänge, gezielte Veränderung und die Wirkung direkt nach der Nutzung.</h2>
 
     <div class="studies">
-      <article class="study glass reveal" style="--d:0ms">
-        <header class="study-head">
-          <span class="badge badge--teal">Studie 1</span>
-          <h3>Langfristige Wirkung</h3>
-          <p class="study-method">Quantitative Längsschnittstudie mit Interventionsphase</p>
-        </header>
-        <p>Gegenstand ist die langfristige Wirkung der sieben Nutzungsmuster auf persönliches Wachstum und psychologisches Wohlbefinden.</p>
-        <ol class="steps">
-          <li><span class="step-n" aria-hidden="true">1</span><div><b>Erhebung</b> Nutzungsmuster, Bedürfnisbefriedigung und Zielgrößen werden quantitativ erhoben, die Zusammenhänge mit Strukturgleichungsmodellen geschätzt.</div></li>
-          <li><span class="step-n" aria-hidden="true">2</span><div><b>Intervention</b> Teilnehmende wenden Mikrointerventionen an. Deren Wirkung wird mit einer Kontrollgruppe ohne Intervention verglichen.</div></li>
-        </ol>
+      <article class="study reveal" style="--d:0ms">
+        <p class="study-tag">Studie 1 · Online-Befragung</p>
+        <h3>Welche Nutzungsmuster hängen mit Wachstum und Wohlbefinden zusammen?</h3>
+        <ul class="study-facts">
+          <li>Anonyme Befragung, rund 15 Minuten</li>
+          <li>Personen von 18 bis 35 Jahren, die soziale Medien nutzen und weniger als fünf Jahre in Vollzeit berufstätig waren</li>
+          <li>Ziel: 1.000 Teilnehmende</li>
+          <li>Auswertung mit Strukturgleichungsmodellen</li>
+        </ul>
       </article>
 
-      <article class="study glass reveal" style="--d:80ms">
-        <header class="study-head">
-          <span class="badge badge--blue">Studie 2</span>
-          <h3>Kurzfristige Wirkung</h3>
-          <p class="study-method">Laborexperiment</p>
-        </header>
-        <p>Im Labor wird gemessen, wie sich das kurzfristige Wohlbefinden und die Aufmerksamkeit unmittelbar nach einer Nutzungsepisode verändern.</p>
+      <article class="study reveal" style="--d:60ms">
+        <p class="study-tag">Studie 2 · Interventionsstudie</p>
+        <h3>Verändern Mikrointerventionen das Wachstum und das Wohlbefinden?</h3>
+        <ul class="study-facts">
+          <li>Teilnehmende wenden Mikrointerventionen in ihrer Social-Media-Nutzung an</li>
+          <li>Vergleich mit einer Kontrollgruppe ohne Intervention</li>
+          <li>Zielgrößen: persönliches Wachstum und psychologisches Wohlbefinden</li>
+        </ul>
+      </article>
+
+      <article class="study reveal" style="--d:120ms">
+        <p class="study-tag">Studie 3 · Laborexperiment</p>
+        <h3>Wie verändern sich Wohlbefinden und Aufmerksamkeit direkt nach der Nutzung?</h3>
+        <ul class="study-facts">
+          <li>Messung vor und nach einer Nutzungsepisode</li>
+          <li>Zielgrößen: kurzfristiges Wohlbefinden und Aufmerksamkeit</li>
+        </ul>
         <div class="lab-visual" aria-hidden="true">
           <span>vorher</span>
           <svg viewBox="0 0 200 40" preserveAspectRatio="none"><path d="M2 30 C40 30 60 30 80 22 S120 8 140 10 S180 18 198 16"/></svg>
@@ -295,10 +297,8 @@
 
   <!-- ============ ZEITPLAN ============ -->
   <section class="section wrap" id="zeitplan" aria-labelledby="zeit-title">
-    <div class="section-head reveal">
-      <p class="eyebrow">Projektverlauf</p>
-      <h2 id="zeit-title" class="h2">Wo das Projekt steht</h2>
-    </div>
+    <p class="label reveal">Projektverlauf</p>
+    <h2 id="zeit-title" class="h2 reveal">Die Datenerhebung läuft bis Ende Februar 2027.</h2>
 
     <div class="timeline reveal" data-timeline data-start="2026-08-01" data-end="2027-06-30">
       <div class="tl-axis" aria-hidden="true">
@@ -306,9 +306,9 @@
       </div>
       <ol class="tl-phases">
         <li class="tl-phase" data-from="2026-08-01" data-to="2026-10-31">
-          <p class="tl-date">Aug – Okt 2026</p>
+          <p class="tl-date">Aug bis Okt 2026</p>
           <h3>Modell und Messinstrumente</h3>
-          <p>Forschungsmodelle für die lang- und kurzfristige Wirkung, Fragebogen</p>
+          <p>Forschungsmodelle für die lang- und die kurzfristige Wirkung, Fragebogen</p>
         </li>
         <li class="tl-phase" data-from="2026-11-01" data-to="2026-11-30">
           <p class="tl-date">Nov 2026</p>
@@ -316,12 +316,12 @@
           <p>Think-Aloud-Pretest des Fragebogens, Antrag bei der Ethikkommission</p>
         </li>
         <li class="tl-phase" data-from="2026-12-01" data-to="2027-02-28">
-          <p class="tl-date">bis Ende Feb 2027</p>
+          <p class="tl-date">Dez 2026 bis Feb 2027</p>
           <h3>Datenerhebung</h3>
-          <p>Befragung, Interventionsphase und Laborexperiment</p>
+          <p>Online-Befragung, Interventionsstudie und Laborexperiment</p>
         </li>
         <li class="tl-phase" data-from="2027-03-01" data-to="2027-06-30">
-          <p class="tl-date">Mär – Jun 2027</p>
+          <p class="tl-date">Mär bis Jun 2027</p>
           <h3>Auswertung und Transfer</h3>
           <p>Messmodelle, Interventionskatalog, GUIndex und Buddy-Prototyp</p>
         </li>
@@ -329,91 +329,85 @@
     </div>
   </section>
 
-  <!-- ============ ERGEBNISSE ============ -->
+  <!-- ============ ERGEBNISSE (Schlussfolie) ============ -->
   <section class="section wrap" id="ergebnisse" aria-labelledby="erg-title">
-    <div class="section-head reveal">
-      <p class="eyebrow">Ergebnisse</p>
-      <h2 id="erg-title" class="h2">Was SMEG liefert</h2>
-    </div>
+    <p class="label reveal">Ergebnisse</p>
+    <h2 id="erg-title" class="h2 reveal">SMEG soll validierte Messinstrumente und Werkzeuge für die Praxis liefern.</h2>
     <ol class="results">
       <li class="reveal">
         <span class="num" aria-hidden="true">01</span>
         <h3>Empirische Daten</h3>
-        <p>Studie 1 liefert Längsschnittdaten zum Zusammenhang zwischen Nutzungsmustern, Bedürfnisbefriedigung, persönlichem Wachstum und psychologischem Wohlbefinden. Studie 2 ergänzt experimentelle Daten zur Veränderung des kurzfristigen Wohlbefindens und der Aufmerksamkeit unmittelbar nach der Nutzung.</p>
+        <p>Studie 1 zeigt, wie Nutzungsmuster, Bedürfnisbefriedigung, Wachstum und Wohlbefinden zusammenhängen. Studie 2 prüft, ob Mikrointerventionen Wachstum und Wohlbefinden verändern. Studie 3 misst Wohlbefinden und Aufmerksamkeit direkt nach der Nutzung.</p>
       </li>
       <li class="reveal">
         <span class="num" aria-hidden="true">02</span>
         <h3>Validierte Messmodelle</h3>
-        <p>Für Studie 1 entsteht ein Messmodell der sieben Nutzungsmuster, validiert zusammen mit etablierten Skalen zu Bedürfnisbefriedigung, Wachstum und Wohlbefinden. Für Studie 2 entsteht ein Messmodell für kurzfristiges Wohlbefinden und Aufmerksamkeit nach einer Nutzungsepisode.</p>
+        <p>Ein Messmodell erfasst die sieben Nutzungsmuster und wird zusammen mit etablierten Skalen zu Bedürfnisbefriedigung, Wachstum und Wohlbefinden validiert. Ein zweites misst kurzfristiges Wohlbefinden und Aufmerksamkeit nach einer Nutzungsepisode.</p>
       </li>
       <li class="reveal">
         <span class="num" aria-hidden="true">03</span>
         <h3>Interventionskatalog</h3>
-        <p>Der Katalog beschreibt Mikrointerventionen, mit denen Nutzende ihre Social-Media-Nutzung verändern können. Für jede Intervention ist dokumentiert, welche Wirkung sie in Studie 1 auf Wachstum und Wohlbefinden zeigt.</p>
+        <p>Der Katalog beschreibt Mikrointerventionen, mit denen Nutzende ihre Social-Media-Nutzung verändern können. Zu jeder Intervention steht, wie sie in Studie 2 auf Wachstum und Wohlbefinden gewirkt hat.</p>
       </li>
       <li class="reveal">
         <span class="num" aria-hidden="true">04</span>
         <h3>Growth Usage Index (GUIndex)</h3>
-        <p>Der GUIndex misst wachstumsorientierte Social-Media-Nutzung und wird aus den Daten von Studie 1 abgeleitet. Er ist für die weitere Forschung und für den Transfer in die Personalentwicklung vorgesehen.</p>
+        <p>Der GUIndex misst wachstumsorientierte Social-Media-Nutzung. Er wird aus den Daten von Studie 1 abgeleitet und ist für die weitere Forschung und für die Personalentwicklung gedacht.</p>
       </li>
       <li class="reveal">
         <span class="num" aria-hidden="true">05</span>
         <h3>Social-Media-Buddy und Design-Prinzipien</h3>
-        <p>Der Prototyp eines Social-Media-Buddys soll Nutzende dabei unterstützen, ihre Nutzung so zu steuern, dass eudaimonisches Wohlbefinden entstehen kann. Aus seiner Entwicklung werden Design-Prinzipien für Social-Media-Plattformen abgeleitet, die sich auch für die Gestaltung einer Lernplattform nutzen lassen.</p>
+        <p>Der Prototyp eines Social-Media-Buddys soll Nutzenden helfen, ihre Nutzung so zu steuern, dass eudaimonisches Wohlbefinden entstehen kann. Aus seiner Entwicklung leitet das Team Design-Prinzipien für Social-Media-Plattformen ab, die sich auch auf Lernplattformen übertragen lassen.</p>
       </li>
     </ol>
   </section>
 
   <!-- ============ MITMACHEN ============ -->
-  <section class="section wrap" id="mitmachen" aria-labelledby="mit-title">
-    <div class="join glass reveal">
+  <section class="join" id="mitmachen" aria-labelledby="mit-title">
+    <div class="wrap join-inner reveal">
       <div class="join-copy">
-        <p class="eyebrow">Mitmachen</p>
-        <h2 id="mit-title" class="h2">Nehmen Sie an der SMEG-Studie teil</h2>
-        <p>Wir suchen Studierende und Berufseinsteigende, die soziale Medien nutzen. Ihre Antworten helfen zu verstehen, welche Nutzung Menschen wachsen lässt. Die Teilnahme ist freiwillig.</p>
+        <p class="label label--dark">Mitmachen</p>
+        <h2 id="mit-title" class="h2 h2--dark">Machen Sie bei der SMEG-Befragung mit.</h2>
+        <p>Gesucht sind Menschen von 18 bis 35 Jahren, die soziale Medien nutzen und weniger als fünf Jahre in Vollzeit berufstätig waren. Die Befragung ist anonym und freiwillig und dauert rund 15 Minuten.</p>
       </div>
       <!-- STUDIENLINK: href durch den Link zur Befragung ersetzen, Text auf „Zur Befragung“ ändern -->
-      <a class="btn btn-yellow btn-lg" data-studienlink href="mailto:manuel.kern@hs-heilbronn.de?subject=Interesse%20an%20der%20SMEG-Studie">Interesse an der Teilnahme melden</a>
+      <a class="btn btn-blue btn-lg" data-studienlink href="mailto:manuel.kern@hs-heilbronn.de?subject=Interesse%20an%20der%20SMEG-Studie">Interesse an der Teilnahme melden</a>
     </div>
   </section>
 
   <!-- ============ TEAM & KONTAKT ============ -->
-  <section class="section wrap team" id="team" aria-labelledby="team-title">
-    <div class="section-head reveal">
-      <p class="eyebrow">Team und Kontakt</p>
-      <h2 id="team-title" class="h2">Wer hinter SMEG steht</h2>
-    </div>
-    <div class="team-grid">
-      <div class="team-info glass reveal">
-        <div class="person person--lead">
-          <p class="tile-label">Projektleitung</p>
-          <h3>Prof. Dr. Manuel Kern</h3>
-          <p class="person-meta">Fakultät Wirtschaft / Wirtschaftsinformatik<br>Forschungsinstitut für Wirtschaftsinformatik</p>
-          <ul class="contact-list">
-            <li><a href="mailto:manuel.kern@hs-heilbronn.de"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>manuel.kern@hs-heilbronn.de</a></li>
-            <li><a href="tel:+4971315046941"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+49 7131 504 6941</a></li>
-          </ul>
-        </div>
-        <div class="people">
-          <p class="tile-label">Forschungsteam</p>
-          <ul>
-            <li><b>Caroline Löhle, B.Sc.</b><span>Wissenschaftliche Mitarbeiterin</span></li>
-            <li><b>Lukas Wenzel, M.Sc.</b><span>Wissenschaftlicher Mitarbeiter</span></li>
-            <li><b>Bilal Dogan</b><span>Studentische Hilfskraft</span></li>
-          </ul>
-        </div>
-        <div class="coop">
-          <p class="tile-label">Kooperation</p>
-          <p>Kooperationsanfragen von Hochschulen, Unternehmen und Plattformanbietern richten Sie bitte an die Projektleitung.</p>
-          <a class="btn btn-blue" href="mailto:manuel.kern@hs-heilbronn.de?subject=Kooperationsanfrage%20SMEG">Kooperation anfragen</a>
-        </div>
+  <section class="section wrap" id="team" aria-labelledby="team-title">
+    <p class="label reveal">Team und Kontakt</p>
+    <h2 id="team-title" class="h2 reveal">Fragen und Kooperationsanfragen beantwortet die Projektleitung.</h2>
+    <div class="team-info reveal">
+      <div class="person">
+        <p class="col-label">Projektleitung</p>
+        <h3>Prof. Dr. Manuel Kern</h3>
+        <p class="person-meta">Fakultät Wirtschaft / Wirtschaftsinformatik<br>Forschungsinstitut für Wirtschaftsinformatik</p>
+        <ul class="contact-list">
+          <li><a href="mailto:manuel.kern@hs-heilbronn.de"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>manuel.kern@hs-heilbronn.de</a></li>
+          <li><a href="tel:+4971315046941"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+49 7131 504 6941</a></li>
+        </ul>
+      </div>
+      <div class="people">
+        <p class="col-label">Forschungsteam</p>
+        <ul>
+          <li><b>Caroline Löhle, B.Sc.</b><span>Wissenschaftliche Mitarbeiterin</span></li>
+          <li><b>Lukas Wenzel, M.Sc.</b><span>Wissenschaftlicher Mitarbeiter</span></li>
+          <li><b>Bilal Dogan</b><span>Studentische Hilfskraft</span></li>
+        </ul>
+      </div>
+      <div class="coop">
+        <p class="col-label">Kooperation</p>
+        <p>Hochschulen, Unternehmen und Plattformanbieter, die mit SMEG zusammenarbeiten möchten, wenden sich an die Projektleitung.</p>
+        <a class="btn btn-blue" href="mailto:manuel.kern@hs-heilbronn.de?subject=Kooperationsanfrage%20SMEG">Kooperation anfragen</a>
       </div>
     </div>
   </section>
 
   <!-- ============ QUELLEN ============ -->
   <section class="wrap refs-wrap" aria-labelledby="refs-title">
-    <details class="refs glass">
+    <details class="refs">
       <summary><h2 id="refs-title">Quellen</h2><span class="refs-count">6 Titel</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary>
       <ol>
         <li>Hancock, J. T., Liu, S. X., Luo, M., &amp; Mieczkowski, H. (2022). <i>Psychological well-being and social media use: A meta-analysis of associations between social media use and depression, anxiety, loneliness, eudaimonic, hedonic and social well-being</i> [Preprint]. SSRN. <a href="https://doi.org/10.2139/ssrn.4053961" rel="noopener">https://doi.org/10.2139/ssrn.4053961</a></li>
@@ -427,21 +421,37 @@
   </section>
 </main>
 
-<footer class="footer wrap">
-  <div class="footer-inner glass">
+<footer class="footer">
+  <div class="quicklinks">
+    <div class="wrap">
+      <p class="quicklinks-title">Quicklinks</p>
+      <ul>
+        <li><a href="#frage">Forschungsfrage</a></li>
+        <li><a href="#modell">Forschungsmodell</a></li>
+        <li><a href="#studien">Studien</a></li>
+        <li><a href="#zeitplan">Zeitplan</a></li>
+        <li><a href="#mitmachen">Mitmachen</a></li>
+        <li><a href="#team">Team und Kontakt</a></li>
+        <li><a href="https://www.hs-heilbronn.de/de/iwi" rel="noopener">Forschungsinstitut für Wirtschaftsinformatik</a></li>
+        <li><a href="https://www.hs-heilbronn.de/de" rel="noopener">Hochschule Heilbronn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom wrap">
     <a class="footer-hhn" href="https://www.hs-heilbronn.de/de" rel="noopener" aria-label="Hochschule Heilbronn">
       <img src="assets/logo/hhn-logo.png" alt="Hochschule Heilbronn" width="652" height="305" loading="lazy">
     </a>
-    <p class="footer-fund">Gefördert durch die Dieter Schwarz Stiftung im Programm „Innovative Sonderprojekte“ der Hochschule Heilbronn.</p>
+    <div class="footer-text">
+      <p>Gefördert von der Dieter Schwarz Stiftung im Programm „Innovative Sonderprojekte“ der Hochschule Heilbronn.</p>
+      <p class="footer-note">Diese Seite setzt keine Cookies und lädt keine externen Inhalte.</p>
+    </div>
     <ul class="footer-links">
-      <li><a href="https://www.hs-heilbronn.de/de/iwi" rel="noopener">IWI</a></li>
       <li><a href="https://www.hs-heilbronn.de/de/impressum" rel="noopener">Impressum</a></li>
       <li><a href="https://www.hs-heilbronn.de/de/datenschutz" rel="noopener">Datenschutz</a></li>
     </ul>
-    <p class="footer-note">Diese Seite setzt keine Cookies und lädt keine externen Inhalte.</p>
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=4" defer></script>
+<script src="assets/js/main.js?v=5" defer></script>
 </body>
 </html>

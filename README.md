@@ -10,7 +10,8 @@ Statisches HTML/CSS/JS ohne Build und ohne externe Anfragen; Deployment über Gi
 | Inhalte | `index.html` |
 | Link zur Befragung | `index.html`, Element mit `data-studienlink` (Kommentar `STUDIENLINK`) |
 | Projektphasen | `index.html`, `.tl-phase` mit `data-from` / `data-to`; Spaltenbreiten in `style.css` (`.tl-phases`) und `main.js` (`weights`) |
-| Farben, Glas, Typo | `assets/css/style.css`, Abschnitt `:root` |
+| Farben, Typo | `assets/css/style.css`, Abschnitt `:root` |
+| Teambild | `assets/img/smeg-team-hero.*`, aus `Teambild.png` (1280 × 720); das eingebrannte Logo oben rechts ist mit Baumkrone aus demselben Foto überdeckt |
 
 Der Projektstand (Monat, aktuelle Phase, Heute-Marker) berechnet sich im Browser aus dem Datum.
 
@@ -19,7 +20,7 @@ Der Projektstand (Monat, aktuelle Phase, Heute-Marker) berechnet sich im Browser
 - Farben der HHN (hs-heilbronn.de): Blau `#354E91`, Gelb `#F8CC1C`, Petrol `#037484`
 - Schrift Rubik (OFL, lokal in `assets/fonts/`)
 - Vokabular von manuelkern.com: Display-Skala, Eyebrows, Motion-Tokens, Masken-Reveals
-- Glaskacheln mit Fallbacks für `prefers-reduced-transparency`, `prefers-contrast` und `prefers-reduced-motion`
+- Gestaltung nach hs-heilbronn.de (flache Flächen, Glas nur am Statuschip im Hero), Fallbacks für `prefers-reduced-transparency`, `prefers-contrast` und `prefers-reduced-motion`
 
 ## Lokal ansehen
 
