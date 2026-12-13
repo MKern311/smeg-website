@@ -66,7 +66,7 @@
   });
 
   const status = document.querySelector('[data-status]');
-  if (status && current) status.textContent = `Aktuell: ${current.title} (${current.date})`;
+  if (status && current) status.textContent = `Aktuell: ${current.title}`;
 
   const timeline = document.querySelector('[data-timeline]');
   if (timeline) {
