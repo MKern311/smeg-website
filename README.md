@@ -11,7 +11,8 @@ Statisches HTML/CSS/JS ohne Build und ohne externe Anfragen; Deployment über Gi
 | Link zur Befragung | `index.html`, Element mit `data-studienlink` (Kommentar `STUDIENLINK`) |
 | Projektphasen | `index.html`, `.tl-phase` mit `data-from` / `data-to`; Spaltenbreiten in `style.css` (`.tl-phases`) und `main.js` (`weights`) |
 | Farben, Typo | `assets/css/style.css`, Abschnitt `:root` |
-| Teambild | `assets/img/smeg-team-hero.*`, aus `Teambild.png` (1280 × 720); das eingebrannte Logo oben rechts ist mit Baumkrone aus demselben Foto überdeckt |
+| Titelbild | `assets/img/smeg-titelbild-1280.*` und `-2048.*`, KI-generiert mit fal.ai gpt-image-2 (2026-12-13), Kennzeichnung „KI-generiertes Bild“ im Bild unten rechts; Prompt und Rohbild in `20_forschung/smeg/09_website/titelbild/` |
+| Teambild | `assets/img/smeg-team.*` im Abschnitt Team, aus `Teambild.png` (1280 × 720); das eingebrannte Logo oben rechts ist mit Baumkrone aus demselben Foto überdeckt |
 
 Der Projektstand (Monat, aktuelle Phase, Heute-Marker) berechnet sich im Browser aus dem Datum.
 

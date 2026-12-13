@@ -213,6 +213,11 @@ button { font: inherit; color: inherit; }
   -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.16);
 }
+.ai-label {
+  position: absolute; right: 12px; bottom: 12px;
+  padding: 0.2rem 0.55rem; border-radius: 3px;
+  font-size: 0.75rem; font-weight: 400; color: #fff; background: rgba(0, 0, 0, 0.55);
+}
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 4px rgba(248, 204, 28, 0.3); flex: none; }
 
 /* ---------- Kennzahlen (wie „Die HHN in Zahlen“) ---------- */
@@ -262,11 +267,21 @@ button { font: inherit; color: inherit; }
 .points h3 { font-size: 1.25rem; color: var(--blue); margin-bottom: 0.3rem; }
 .points p { color: var(--ink-2); }
 .gap {
-  margin-top: 0.4rem; padding: 1.3rem 1.4rem;
-  background: #fff8d6; border-left: 4px solid var(--yellow);
+  position: relative; overflow: hidden;
+  margin-top: 0.6rem; padding: 1.5rem 1.6rem 1.6rem; padding-right: clamp(1.6rem, 9vw, 7rem);
+  background: var(--teal); color: #fff;
 }
-.gap-label { font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.35rem; }
-.gap p:last-child { color: var(--ink); font-weight: 400; }
+.gap::after { /* großes Fragezeichen als ruhiges Bildzeichen */
+  content: "?"; position: absolute; right: 0.15em; bottom: -0.2em;
+  font-size: clamp(7rem, 12vw, 10rem); line-height: 1; font-weight: 500;
+  color: rgba(255, 255, 255, 0.14); pointer-events: none;
+}
+.gap-label {
+  display: inline-block; margin-bottom: 0.7rem; padding: 0.2rem 0.55rem; border-radius: 3px;
+  background: var(--yellow); color: #000;
+  font-size: 0.75rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+}
+.gap p:last-child { position: relative; font-size: 1.0625rem; font-weight: 400; line-height: 1.55; color: #fff; }
 
 /* ---------- Forschungsfrage (blaues Band) ---------- */
 .question {
@@ -332,19 +347,19 @@ button { font: inherit; color: inherit; }
 .outcome {
   position: relative;
   display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 0.85rem;
-  padding: 0.95rem 1.05rem; border-radius: var(--r);
-  background: #fff;
-  border: 1px solid var(--line); border-left: 4px solid var(--teal);
-  transition: opacity 0.3s ease, border-color 0.3s ease;
+  padding: 1rem 1.1rem 1.05rem; border-radius: var(--r);
+  background: var(--teal); color: #fff;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
 }
-.outcome .node { width: 14px; height: 14px; border-radius: 50%; background: var(--blue); margin-top: 5px; }
-.outcome--peak .node { background: var(--yellow); box-shadow: 0 0 0 4px rgba(248, 204, 28, 0.3); }
-.outcome h3 { font-size: 1.125rem; color: var(--blue); line-height: 1.25; }
-.outcome .src { font-size: 0.8125rem; font-weight: 400; color: var(--muted); margin: 2px 0 8px; }
+.outcome .node { width: 14px; height: 14px; border-radius: 50%; background: #fff; margin-top: 5px; box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25); }
+.outcome--peak { background: var(--teal-700); }
+.outcome--peak .node { background: var(--yellow); box-shadow: 0 0 0 4px rgba(248, 204, 28, 0.35); }
+.outcome h3 { font-size: 1.125rem; color: #fff; line-height: 1.25; }
+.outcome .src { font-size: 0.8125rem; font-weight: 400; color: rgba(255, 255, 255, 0.88); margin: 2px 0 8px; }
 .facets { display: flex; flex-wrap: wrap; gap: 5px; }
 .facets li {
   font-size: 0.78rem; font-weight: 400; line-height: 1.3; padding: 3px 8px; border-radius: 3px;
-  background: var(--blue-50); color: var(--ink-2);
+  background: #fff; color: var(--teal-700);
 }
 
 .model-caption {
@@ -464,10 +479,14 @@ button { font: inherit; color: inherit; }
 .join-copy > p:last-child { color: #000; font-weight: 400; }
 
 /* ---------- Team ---------- */
+.team-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 20px; align-items: stretch; }
+.team-photo { margin: 0; min-height: 100%; }
+.team-photo picture, .team-photo img { display: block; width: 100%; height: 100%; }
+.team-photo img { object-fit: cover; object-position: 48% 60%; min-height: 320px; border-radius: var(--r-card); }
 .team-info {
   background: #fff; border: 1px solid var(--line); border-radius: var(--r-card);
-  padding: clamp(22px, 3.2vw, 40px);
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(24px, 4vw, 56px);
+  padding: clamp(22px, 3vw, 36px);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.6rem clamp(24px, 3vw, 40px);
 }
 .col-label { font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 .person h3 { font-size: 1.4rem; color: var(--blue); margin: 0.35rem 0 0.25rem; }
@@ -487,7 +506,8 @@ button { font: inherit; color: inherit; }
 .people li:last-child { border-bottom: 0; }
 .people b { color: var(--ink); }
 .people span { color: var(--muted); font-size: 0.9375rem; }
-.coop { display: grid; gap: 0.8rem; align-content: start; justify-items: start; padding-left: clamp(0px, 3vw, 40px); border-left: 1px solid var(--line); }
+.coop { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.4rem 1.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.coop .col-label { grid-column: 1 / -1; }
 .coop p:not(.col-label) { color: var(--ink-2); font-size: 0.9875rem; }
 
 /* ---------- Quellen ---------- */
@@ -561,11 +581,11 @@ button { font: inherit; color: inherit; }
 @media (max-width: 960px) {
   /* Text läuft hier über die ganze Breite: Verlauf endet dunkler, damit Weiß AA hält */
   .hero-band, .question { background: linear-gradient(90deg, var(--blue) 0%, #2f63a8 60%, var(--sky) 100%); }
-  .hero-photo img { aspect-ratio: 4 / 3; object-position: 48% 40%; }
+  .hero-photo img { aspect-ratio: 4 / 3; object-position: 45% 50%; }
   .split { grid-template-columns: 1fr; }
   .split-lead { position: static; }
-  .team-info { grid-template-columns: 1fr 1fr; }
-  .coop { grid-column: 1 / -1; padding-left: 0; border-left: 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+  .team-grid { grid-template-columns: 1fr; }
+  .team-photo img { aspect-ratio: 16 / 9; min-height: 0; }
   .results { grid-template-columns: 1fr; }
 
   /* Modell gestapelt: Muster → Bedürfnis je Gruppe, darunter die Zielgrößen */
@@ -604,6 +624,7 @@ button { font: inherit; color: inherit; }
   .tl-phases { grid-template-columns: 1fr; }
   .refs ol { columns: 1; }
   .team-info { grid-template-columns: 1fr; }
+  .coop { grid-template-columns: 1fr; justify-items: start; }
   .join .btn { width: 100%; }
   .quicklinks ul { grid-template-columns: 1fr; }
   .footer-bottom { grid-template-columns: 1fr; }
